@@ -41,6 +41,15 @@ Structured Report  (strengths · weaknesses · priority action plan)
 
 ---
 
+
+## Backend Workflow
+
+<p align="center">
+  <img src="assets/workflow.png" alt="CritiqueConnect Workflow" width="1000"/>
+</p>
+
+---
+
 ## Results
 
 | Metric | Result | Baseline |
